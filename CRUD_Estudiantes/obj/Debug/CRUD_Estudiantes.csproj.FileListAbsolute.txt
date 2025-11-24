@@ -1,0 +1,11 @@
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\bin\Debug\CRUD_Estudiantes.exe.config
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\bin\Debug\CRUD_Estudiantes.exe
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\bin\Debug\CRUD_Estudiantes.pdb
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\obj\Debug\CRUD_Estudiantes.csproj.AssemblyReference.cache
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\obj\Debug\CRUD_Estudiantes.Form1.resources
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\obj\Debug\CRUD_Estudiantes.Properties.Resources.resources
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\obj\Debug\CRUD_Estudiantes.csproj.GenerateResource.cache
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\obj\Debug\CRUD_Estudiantes.csproj.CoreCompileInputs.cache
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\obj\Debug\CRUD_Estudiantes.exe
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\obj\Debug\CRUD_Estudiantes.pdb
+C:\Users\Aldi\source\repos\CRUD_Estudiantes\CRUD_Estudiantes\obj\Debug\CRUD_Estudiantes.exe.config
